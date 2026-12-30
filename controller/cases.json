@@ -1,0 +1,992 @@
+{
+  "D60_45": {
+    "kph": 60,
+    "mu": 0.45,
+    "stop": 11.14,
+    "brake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.12,
+      "hold": 0.15
+    },
+    "rearBrake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.24,
+      "hold": 0.15,
+      "R": 0.325,
+      "preview": 0.1,
+      "forecastLimit": 0.12,
+      "slipLimit": 0.1
+    },
+    "throttle": {
+      "amplitude": 0,
+      "start": 0.5,
+      "rise": 0.2,
+      "hold": 0.5
+    },
+    "steerTime": [
+      0,
+      11.14
+    ],
+    "steerDeg": [
+      0,
+      0
+    ],
+    "speedHold": true,
+    "probeRequests": [],
+    "challengeStart": 100,
+    "challengeAmplitude": 0,
+    "plannedStart": 0,
+    "plannedSteerTime": [
+      0,
+      11.14
+    ],
+    "plannedSteerDeg": [
+      0,
+      0
+    ],
+    "plannedBrakeTime": [
+      0,
+      11.14
+    ],
+    "plannedBrakePressure": [
+      0,
+      0
+    ],
+    "plannedThrottle": 0.10748327173160409,
+    "method": "ADAPTIVE",
+    "controlStart": 0.02,
+    "pathKind": "ISO_DLC",
+    "curvature": 0,
+    "initialOffset": 0,
+    "curveStart": 35,
+    "curveRise": 22,
+    "curveHold": 65,
+    "curveFall": 22,
+    "scoreStartS": 20.000000046059586,
+    "scoreEndS": 170.3720626671462,
+    "trackingSpeedHold": true,
+    "speedGovernor": false,
+    "engineeringSteering": true,
+    "maxCommandFrontRateDegps": 20,
+    "variant": "B",
+    "commandPeriod": 0.02,
+    "vehicleStep": 0.00025,
+    "integrationMethod": 0,
+    "fineNativeOutput": true,
+    "tyreStiffnessScale": 1
+  },
+  "D60_65": {
+    "kph": 60,
+    "mu": 0.65,
+    "stop": 11.14,
+    "brake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.12,
+      "hold": 0.15
+    },
+    "rearBrake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.24,
+      "hold": 0.15,
+      "R": 0.325,
+      "preview": 0.1,
+      "forecastLimit": 0.12,
+      "slipLimit": 0.1
+    },
+    "throttle": {
+      "amplitude": 0,
+      "start": 0.5,
+      "rise": 0.2,
+      "hold": 0.5
+    },
+    "steerTime": [
+      0,
+      11.14
+    ],
+    "steerDeg": [
+      0,
+      0
+    ],
+    "speedHold": true,
+    "probeRequests": [],
+    "challengeStart": 100,
+    "challengeAmplitude": 0,
+    "plannedStart": 0,
+    "plannedSteerTime": [
+      0,
+      11.14
+    ],
+    "plannedSteerDeg": [
+      0,
+      0
+    ],
+    "plannedBrakeTime": [
+      0,
+      11.14
+    ],
+    "plannedBrakePressure": [
+      0,
+      0
+    ],
+    "plannedThrottle": 0.10748327173160409,
+    "method": "ADAPTIVE",
+    "controlStart": 0.02,
+    "pathKind": "ISO_DLC",
+    "curvature": 0,
+    "initialOffset": 0,
+    "curveStart": 35,
+    "curveRise": 22,
+    "curveHold": 65,
+    "curveFall": 22,
+    "scoreStartS": 20.000000046059586,
+    "scoreEndS": 170.3720626671462,
+    "trackingSpeedHold": true,
+    "speedGovernor": false,
+    "engineeringSteering": true,
+    "maxCommandFrontRateDegps": 20,
+    "variant": "B",
+    "commandPeriod": 0.02,
+    "vehicleStep": 0.00025,
+    "integrationMethod": 0,
+    "fineNativeOutput": true,
+    "tyreStiffnessScale": 1
+  },
+  "D60_85": {
+    "kph": 60,
+    "mu": 0.85,
+    "stop": 11.14,
+    "brake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.12,
+      "hold": 0.15
+    },
+    "rearBrake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.24,
+      "hold": 0.15,
+      "R": 0.325,
+      "preview": 0.1,
+      "forecastLimit": 0.12,
+      "slipLimit": 0.1
+    },
+    "throttle": {
+      "amplitude": 0,
+      "start": 0.5,
+      "rise": 0.2,
+      "hold": 0.5
+    },
+    "steerTime": [
+      0,
+      11.14
+    ],
+    "steerDeg": [
+      0,
+      0
+    ],
+    "speedHold": true,
+    "probeRequests": [],
+    "challengeStart": 100,
+    "challengeAmplitude": 0,
+    "plannedStart": 0,
+    "plannedSteerTime": [
+      0,
+      11.14
+    ],
+    "plannedSteerDeg": [
+      0,
+      0
+    ],
+    "plannedBrakeTime": [
+      0,
+      11.14
+    ],
+    "plannedBrakePressure": [
+      0,
+      0
+    ],
+    "plannedThrottle": 0.10748327173160409,
+    "method": "ADAPTIVE",
+    "controlStart": 0.02,
+    "pathKind": "ISO_DLC",
+    "curvature": 0,
+    "initialOffset": 0,
+    "curveStart": 35,
+    "curveRise": 22,
+    "curveHold": 65,
+    "curveFall": 22,
+    "scoreStartS": 20.000000046059586,
+    "scoreEndS": 170.3720626671462,
+    "trackingSpeedHold": true,
+    "speedGovernor": false,
+    "engineeringSteering": true,
+    "maxCommandFrontRateDegps": 20,
+    "variant": "B",
+    "commandPeriod": 0.02,
+    "vehicleStep": 0.00025,
+    "integrationMethod": 0,
+    "fineNativeOutput": true,
+    "tyreStiffnessScale": 1
+  },
+  "D60_step": {
+    "kph": 60,
+    "mu": 0.85,
+    "stop": 11.14,
+    "brake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.12,
+      "hold": 0.15
+    },
+    "rearBrake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.24,
+      "hold": 0.15,
+      "R": 0.325,
+      "preview": 0.1,
+      "forecastLimit": 0.12,
+      "slipLimit": 0.1
+    },
+    "throttle": {
+      "amplitude": 0,
+      "start": 0.5,
+      "rise": 0.2,
+      "hold": 0.5
+    },
+    "steerTime": [
+      0,
+      11.14
+    ],
+    "steerDeg": [
+      0,
+      0
+    ],
+    "speedHold": true,
+    "probeRequests": [],
+    "challengeStart": 100,
+    "challengeAmplitude": 0,
+    "plannedStart": 0,
+    "plannedSteerTime": [
+      0,
+      11.14
+    ],
+    "plannedSteerDeg": [
+      0,
+      0
+    ],
+    "plannedBrakeTime": [
+      0,
+      11.14
+    ],
+    "plannedBrakePressure": [
+      0,
+      0
+    ],
+    "plannedThrottle": 0.10748327173160409,
+    "method": "ADAPTIVE",
+    "controlStart": 0.02,
+    "pathKind": "ISO_DLC",
+    "curvature": 0,
+    "initialOffset": 0,
+    "curveStart": 35,
+    "curveRise": 22,
+    "curveHold": 65,
+    "curveFall": 22,
+    "scoreStartS": 20.000000046059586,
+    "scoreEndS": 170.3720626671462,
+    "trackingSpeedHold": true,
+    "speedGovernor": false,
+    "engineeringSteering": true,
+    "maxCommandFrontRateDegps": 20,
+    "variant": "B",
+    "commandPeriod": 0.02,
+    "vehicleStep": 0.00025,
+    "integrationMethod": 0,
+    "fineNativeOutput": true,
+    "tyreStiffnessScale": 1,
+    "muRoadTable": [
+      [
+        -1000,
+        0.85
+      ],
+      [
+        48,
+        0.85
+      ],
+      [
+        48.2,
+        0.45
+      ],
+      [
+        1000,
+        0.45
+      ]
+    ]
+  },
+  "D80_45": {
+    "kph": 80,
+    "mu": 0.45,
+    "stop": 8.58,
+    "brake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.12,
+      "hold": 0.15
+    },
+    "rearBrake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.24,
+      "hold": 0.15,
+      "R": 0.325,
+      "preview": 0.1,
+      "forecastLimit": 0.12,
+      "slipLimit": 0.1
+    },
+    "throttle": {
+      "amplitude": 0,
+      "start": 0.5,
+      "rise": 0.2,
+      "hold": 0.5
+    },
+    "steerTime": [
+      0,
+      8.58
+    ],
+    "steerDeg": [
+      0,
+      0
+    ],
+    "speedHold": true,
+    "probeRequests": [],
+    "challengeStart": 100,
+    "challengeAmplitude": 0,
+    "plannedStart": 0,
+    "plannedSteerTime": [
+      0,
+      8.58
+    ],
+    "plannedSteerDeg": [
+      0,
+      0
+    ],
+    "plannedBrakeTime": [
+      0,
+      8.58
+    ],
+    "plannedBrakePressure": [
+      0,
+      0
+    ],
+    "plannedThrottle": 0.10748327173160409,
+    "method": "ADAPTIVE",
+    "controlStart": 0.02,
+    "pathKind": "ISO_DLC",
+    "curvature": 0,
+    "initialOffset": 0,
+    "curveStart": 35,
+    "curveRise": 22,
+    "curveHold": 65,
+    "curveFall": 22,
+    "scoreStartS": 20.000000046059586,
+    "scoreEndS": 170.3720626671462,
+    "trackingSpeedHold": true,
+    "speedGovernor": false,
+    "engineeringSteering": true,
+    "maxCommandFrontRateDegps": 20,
+    "variant": "B",
+    "commandPeriod": 0.02,
+    "vehicleStep": 0.00025,
+    "integrationMethod": 0,
+    "fineNativeOutput": true,
+    "tyreStiffnessScale": 1
+  },
+  "D80_65": {
+    "kph": 80,
+    "mu": 0.65,
+    "stop": 8.58,
+    "brake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.12,
+      "hold": 0.15
+    },
+    "rearBrake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.24,
+      "hold": 0.15,
+      "R": 0.325,
+      "preview": 0.1,
+      "forecastLimit": 0.12,
+      "slipLimit": 0.1
+    },
+    "throttle": {
+      "amplitude": 0,
+      "start": 0.5,
+      "rise": 0.2,
+      "hold": 0.5
+    },
+    "steerTime": [
+      0,
+      8.58
+    ],
+    "steerDeg": [
+      0,
+      0
+    ],
+    "speedHold": true,
+    "probeRequests": [],
+    "challengeStart": 100,
+    "challengeAmplitude": 0,
+    "plannedStart": 0,
+    "plannedSteerTime": [
+      0,
+      8.58
+    ],
+    "plannedSteerDeg": [
+      0,
+      0
+    ],
+    "plannedBrakeTime": [
+      0,
+      8.58
+    ],
+    "plannedBrakePressure": [
+      0,
+      0
+    ],
+    "plannedThrottle": 0.10748327173160409,
+    "method": "ADAPTIVE",
+    "controlStart": 0.02,
+    "pathKind": "ISO_DLC",
+    "curvature": 0,
+    "initialOffset": 0,
+    "curveStart": 35,
+    "curveRise": 22,
+    "curveHold": 65,
+    "curveFall": 22,
+    "scoreStartS": 20.000000046059586,
+    "scoreEndS": 170.3720626671462,
+    "trackingSpeedHold": true,
+    "speedGovernor": false,
+    "engineeringSteering": true,
+    "maxCommandFrontRateDegps": 20,
+    "variant": "B",
+    "commandPeriod": 0.02,
+    "vehicleStep": 0.00025,
+    "integrationMethod": 0,
+    "fineNativeOutput": true,
+    "tyreStiffnessScale": 1
+  },
+  "D80_85": {
+    "kph": 80,
+    "mu": 0.85,
+    "stop": 8.58,
+    "brake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.12,
+      "hold": 0.15
+    },
+    "rearBrake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.24,
+      "hold": 0.15,
+      "R": 0.325,
+      "preview": 0.1,
+      "forecastLimit": 0.12,
+      "slipLimit": 0.1
+    },
+    "throttle": {
+      "amplitude": 0,
+      "start": 0.5,
+      "rise": 0.2,
+      "hold": 0.5
+    },
+    "steerTime": [
+      0,
+      8.58
+    ],
+    "steerDeg": [
+      0,
+      0
+    ],
+    "speedHold": true,
+    "probeRequests": [],
+    "challengeStart": 100,
+    "challengeAmplitude": 0,
+    "plannedStart": 0,
+    "plannedSteerTime": [
+      0,
+      8.58
+    ],
+    "plannedSteerDeg": [
+      0,
+      0
+    ],
+    "plannedBrakeTime": [
+      0,
+      8.58
+    ],
+    "plannedBrakePressure": [
+      0,
+      0
+    ],
+    "plannedThrottle": 0.10748327173160409,
+    "method": "ADAPTIVE",
+    "controlStart": 0.02,
+    "pathKind": "ISO_DLC",
+    "curvature": 0,
+    "initialOffset": 0,
+    "curveStart": 35,
+    "curveRise": 22,
+    "curveHold": 65,
+    "curveFall": 22,
+    "scoreStartS": 20.000000046059586,
+    "scoreEndS": 170.3720626671462,
+    "trackingSpeedHold": true,
+    "speedGovernor": false,
+    "engineeringSteering": true,
+    "maxCommandFrontRateDegps": 20,
+    "variant": "B",
+    "commandPeriod": 0.02,
+    "vehicleStep": 0.00025,
+    "integrationMethod": 0,
+    "fineNativeOutput": true,
+    "tyreStiffnessScale": 1
+  },
+  "D80_step": {
+    "kph": 80,
+    "mu": 0.85,
+    "stop": 8.58,
+    "brake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.12,
+      "hold": 0.15
+    },
+    "rearBrake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.24,
+      "hold": 0.15,
+      "R": 0.325,
+      "preview": 0.1,
+      "forecastLimit": 0.12,
+      "slipLimit": 0.1
+    },
+    "throttle": {
+      "amplitude": 0,
+      "start": 0.5,
+      "rise": 0.2,
+      "hold": 0.5
+    },
+    "steerTime": [
+      0,
+      8.58
+    ],
+    "steerDeg": [
+      0,
+      0
+    ],
+    "speedHold": true,
+    "probeRequests": [],
+    "challengeStart": 100,
+    "challengeAmplitude": 0,
+    "plannedStart": 0,
+    "plannedSteerTime": [
+      0,
+      8.58
+    ],
+    "plannedSteerDeg": [
+      0,
+      0
+    ],
+    "plannedBrakeTime": [
+      0,
+      8.58
+    ],
+    "plannedBrakePressure": [
+      0,
+      0
+    ],
+    "plannedThrottle": 0.10748327173160409,
+    "method": "ADAPTIVE",
+    "controlStart": 0.02,
+    "pathKind": "ISO_DLC",
+    "curvature": 0,
+    "initialOffset": 0,
+    "curveStart": 35,
+    "curveRise": 22,
+    "curveHold": 65,
+    "curveFall": 22,
+    "scoreStartS": 20.000000046059586,
+    "scoreEndS": 170.3720626671462,
+    "trackingSpeedHold": true,
+    "speedGovernor": false,
+    "engineeringSteering": true,
+    "maxCommandFrontRateDegps": 20,
+    "variant": "B",
+    "commandPeriod": 0.02,
+    "vehicleStep": 0.00025,
+    "integrationMethod": 0,
+    "fineNativeOutput": true,
+    "tyreStiffnessScale": 1,
+    "muRoadTable": [
+      [
+        -1000,
+        0.85
+      ],
+      [
+        48,
+        0.85
+      ],
+      [
+        48.2,
+        0.45
+      ],
+      [
+        1000,
+        0.45
+      ]
+    ]
+  },
+  "D100_45": {
+    "kph": 100,
+    "mu": 0.45,
+    "stop": 7.04,
+    "brake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.12,
+      "hold": 0.15
+    },
+    "rearBrake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.24,
+      "hold": 0.15,
+      "R": 0.325,
+      "preview": 0.1,
+      "forecastLimit": 0.12,
+      "slipLimit": 0.1
+    },
+    "throttle": {
+      "amplitude": 0,
+      "start": 0.5,
+      "rise": 0.2,
+      "hold": 0.5
+    },
+    "steerTime": [
+      0,
+      7.04
+    ],
+    "steerDeg": [
+      0,
+      0
+    ],
+    "speedHold": true,
+    "probeRequests": [],
+    "challengeStart": 100,
+    "challengeAmplitude": 0,
+    "plannedStart": 0,
+    "plannedSteerTime": [
+      0,
+      7.04
+    ],
+    "plannedSteerDeg": [
+      0,
+      0
+    ],
+    "plannedBrakeTime": [
+      0,
+      7.04
+    ],
+    "plannedBrakePressure": [
+      0,
+      0
+    ],
+    "plannedThrottle": 0.10748327173160409,
+    "method": "ADAPTIVE",
+    "controlStart": 0.02,
+    "pathKind": "ISO_DLC",
+    "curvature": 0,
+    "initialOffset": 0,
+    "curveStart": 35,
+    "curveRise": 22,
+    "curveHold": 65,
+    "curveFall": 22,
+    "scoreStartS": 20.000000046059586,
+    "scoreEndS": 170.3720626671462,
+    "trackingSpeedHold": true,
+    "speedGovernor": false,
+    "engineeringSteering": true,
+    "maxCommandFrontRateDegps": 20,
+    "variant": "B",
+    "commandPeriod": 0.02,
+    "vehicleStep": 0.00025,
+    "integrationMethod": 0,
+    "fineNativeOutput": true,
+    "tyreStiffnessScale": 1
+  },
+  "D100_65": {
+    "kph": 100,
+    "mu": 0.65,
+    "stop": 7.04,
+    "brake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.12,
+      "hold": 0.15
+    },
+    "rearBrake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.24,
+      "hold": 0.15,
+      "R": 0.325,
+      "preview": 0.1,
+      "forecastLimit": 0.12,
+      "slipLimit": 0.1
+    },
+    "throttle": {
+      "amplitude": 0,
+      "start": 0.5,
+      "rise": 0.2,
+      "hold": 0.5
+    },
+    "steerTime": [
+      0,
+      7.04
+    ],
+    "steerDeg": [
+      0,
+      0
+    ],
+    "speedHold": true,
+    "probeRequests": [],
+    "challengeStart": 100,
+    "challengeAmplitude": 0,
+    "plannedStart": 0,
+    "plannedSteerTime": [
+      0,
+      7.04
+    ],
+    "plannedSteerDeg": [
+      0,
+      0
+    ],
+    "plannedBrakeTime": [
+      0,
+      7.04
+    ],
+    "plannedBrakePressure": [
+      0,
+      0
+    ],
+    "plannedThrottle": 0.10748327173160409,
+    "method": "ADAPTIVE",
+    "controlStart": 0.02,
+    "pathKind": "ISO_DLC",
+    "curvature": 0,
+    "initialOffset": 0,
+    "curveStart": 35,
+    "curveRise": 22,
+    "curveHold": 65,
+    "curveFall": 22,
+    "scoreStartS": 20.000000046059586,
+    "scoreEndS": 170.3720626671462,
+    "trackingSpeedHold": true,
+    "speedGovernor": false,
+    "engineeringSteering": true,
+    "maxCommandFrontRateDegps": 20,
+    "variant": "B",
+    "commandPeriod": 0.02,
+    "vehicleStep": 0.00025,
+    "integrationMethod": 0,
+    "fineNativeOutput": true,
+    "tyreStiffnessScale": 1
+  },
+  "D100_85": {
+    "kph": 100,
+    "mu": 0.85,
+    "stop": 7.04,
+    "brake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.12,
+      "hold": 0.15
+    },
+    "rearBrake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.24,
+      "hold": 0.15,
+      "R": 0.325,
+      "preview": 0.1,
+      "forecastLimit": 0.12,
+      "slipLimit": 0.1
+    },
+    "throttle": {
+      "amplitude": 0,
+      "start": 0.5,
+      "rise": 0.2,
+      "hold": 0.5
+    },
+    "steerTime": [
+      0,
+      7.04
+    ],
+    "steerDeg": [
+      0,
+      0
+    ],
+    "speedHold": true,
+    "probeRequests": [],
+    "challengeStart": 100,
+    "challengeAmplitude": 0,
+    "plannedStart": 0,
+    "plannedSteerTime": [
+      0,
+      7.04
+    ],
+    "plannedSteerDeg": [
+      0,
+      0
+    ],
+    "plannedBrakeTime": [
+      0,
+      7.04
+    ],
+    "plannedBrakePressure": [
+      0,
+      0
+    ],
+    "plannedThrottle": 0.10748327173160409,
+    "method": "ADAPTIVE",
+    "controlStart": 0.02,
+    "pathKind": "ISO_DLC",
+    "curvature": 0,
+    "initialOffset": 0,
+    "curveStart": 35,
+    "curveRise": 22,
+    "curveHold": 65,
+    "curveFall": 22,
+    "scoreStartS": 20.000000046059586,
+    "scoreEndS": 170.3720626671462,
+    "trackingSpeedHold": true,
+    "speedGovernor": false,
+    "engineeringSteering": true,
+    "maxCommandFrontRateDegps": 20,
+    "variant": "B",
+    "commandPeriod": 0.02,
+    "vehicleStep": 0.00025,
+    "integrationMethod": 0,
+    "fineNativeOutput": true,
+    "tyreStiffnessScale": 1
+  },
+  "D100_step": {
+    "kph": 100,
+    "mu": 0.85,
+    "stop": 7.04,
+    "brake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.12,
+      "hold": 0.15
+    },
+    "rearBrake": {
+      "amplitude": 0,
+      "start": 1.5,
+      "rise": 0.24,
+      "hold": 0.15,
+      "R": 0.325,
+      "preview": 0.1,
+      "forecastLimit": 0.12,
+      "slipLimit": 0.1
+    },
+    "throttle": {
+      "amplitude": 0,
+      "start": 0.5,
+      "rise": 0.2,
+      "hold": 0.5
+    },
+    "steerTime": [
+      0,
+      7.04
+    ],
+    "steerDeg": [
+      0,
+      0
+    ],
+    "speedHold": true,
+    "probeRequests": [],
+    "challengeStart": 100,
+    "challengeAmplitude": 0,
+    "plannedStart": 0,
+    "plannedSteerTime": [
+      0,
+      7.04
+    ],
+    "plannedSteerDeg": [
+      0,
+      0
+    ],
+    "plannedBrakeTime": [
+      0,
+      7.04
+    ],
+    "plannedBrakePressure": [
+      0,
+      0
+    ],
+    "plannedThrottle": 0.10748327173160409,
+    "method": "ADAPTIVE",
+    "controlStart": 0.02,
+    "pathKind": "ISO_DLC",
+    "curvature": 0,
+    "initialOffset": 0,
+    "curveStart": 35,
+    "curveRise": 22,
+    "curveHold": 65,
+    "curveFall": 22,
+    "scoreStartS": 20.000000046059586,
+    "scoreEndS": 170.3720626671462,
+    "trackingSpeedHold": true,
+    "speedGovernor": false,
+    "engineeringSteering": true,
+    "maxCommandFrontRateDegps": 20,
+    "variant": "B",
+    "commandPeriod": 0.02,
+    "vehicleStep": 0.00025,
+    "integrationMethod": 0,
+    "fineNativeOutput": true,
+    "tyreStiffnessScale": 1,
+    "muRoadTable": [
+      [
+        -1000,
+        0.85
+      ],
+      [
+        48,
+        0.85
+      ],
+      [
+        48.2,
+        0.45
+      ],
+      [
+        1000,
+        0.45
+      ]
+    ]
+  }
+}
