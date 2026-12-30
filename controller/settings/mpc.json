@@ -1,0 +1,74 @@
+{
+  "Ts": 0.02,
+  "Np": 20,
+  "nodes": [
+    1,
+    4,
+    6,
+    9,
+    12,
+    15,
+    17,
+    20
+  ],
+  "qY": 200,
+  "qPsi": 1000,
+  "qR": 0,
+  "qBeta": 500,
+  "rAngle": 22.2222222,
+  "rDelta": 27000,
+  "terminalFactor": 2,
+  "slackR": 1000000.0,
+  "slackBeta": 1000000.0,
+  "maxSteerDeg": 5,
+  "maxRateDegps": 20,
+  "maxBetaDeg": 3,
+  "yawCapacityFraction": 1.0,
+  "finiteDifference": 0.0001,
+  "initialC": [
+    158497.69836403872,
+    92061.82952975704
+  ],
+  "initialK": 1,
+  "maxAlphaDeg": 5.0,
+  "yawConstraint": false,
+  "qIntegral": 0,
+  "integralLimit": 0.05,
+  "headingMode": "body",
+  "kinematicMode": "trapezoid",
+  "modelCgain": 1,
+  "modelMuKgain": 1,
+  "alphaConstraint": true,
+  "sqpIterations": 2,
+  "qpExactFeasible": true,
+  "aligningShape": true,
+  "onlineLateralMu": true,
+  "qualityGate": {
+    "min_ay_over_candidate_mu_g": 0.4,
+    "min_fraction_of_recent_peak_ay": 0.8,
+    "samples": 25
+  },
+  "jumpConfig": {
+    "fast_samples": 4,
+    "consecutive": 3,
+    "min_jump": 0.24,
+    "gain": 12.0,
+    "width": 0.18
+  },
+  "observerPeakScale": 0.9734818669074214,
+  "useLatestC": true,
+  "slowGain": 0.05,
+  "observerCNominalTolerance": 0.05,
+  "earlyGrip": {
+    "relativeWidth": 0.35,
+    "loadFraction": 0.3,
+    "votes": 3,
+    "maxDrift": 0.02
+  },
+  "startupFit": {
+    "relativeWidth": 0.6,
+    "loadFraction": 0.25,
+    "shortAgreement": 0.03
+  },
+  "initialMu": 0.85
+}

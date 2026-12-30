@@ -1,0 +1,29 @@
+{
+  "qYScaleBounds": [
+    1,
+    8.8
+  ],
+  "rDeltaScaleBounds": [
+    0.140625,
+    1.046875
+  ],
+  "filterTimeS": 0.1,
+  "maxScaleRatePerS": 4.25,
+  "trackingScale": 100,
+  "incrementScale": 32000,
+  "calibration": {
+    "c0": 0.11,
+    "cw": 0.45,
+    "h0": 0.5,
+    "hw": 0.7,
+    "lambda": 0.45,
+    "Gmm": 1.5,
+    "Emm": 1.5,
+    "power": 0.45,
+    "Qlo": 110.0,
+    "Qhi": 880.0,
+    "Rhi": 33500.0,
+    "Rlo": 4500.0,
+    "look": 55
+  }
+}
