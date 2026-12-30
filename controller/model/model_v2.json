@@ -1,0 +1,33 @@
+{
+  "curvature": [
+    84.00501159086349,
+    96.59334390008262
+  ],
+  "responseLength": [
+    0.5006129662171291,
+    0.16769419517774486
+  ],
+  "trail": 0.06207183776579507,
+  "initialC": [
+    158497.69836403872,
+    92061.82952975704
+  ],
+  "C_bounds": [
+    [
+      50000,
+      250000
+    ],
+    [
+      30000,
+      180000
+    ]
+  ],
+  "window_s": 2.5,
+  "update_s": 0.2,
+  "block_s": 0.02,
+  "min_blocks": 15,
+  "min_slip_rms_deg": 0.08,
+  "max_condition": 30,
+  "max_residual_fraction": 0.05,
+  "startupWindow_s": 0.5
+}

@@ -1,0 +1,17 @@
+{
+  "mu_max_ay_g": 0.03,
+  "mu_max_delta_deg": 0.12,
+  "mu_max_roll_rate_degps": 0.5,
+  "mu_max_alpha_deg": 0.18,
+  "mu_max_lateral_utilization": 0.1,
+  "probe_eligible_dwell_s": 0.2,
+  "C_max_rear_kappa": 0.006,
+  "C_max_front_kappa": 0.01,
+  "C_max_brake_torque_Nm": 30,
+  "C_max_alpha_deg": 1.0,
+  "C_max_alpha_over_mu_rad": 0.05,
+  "mu_learning_end_s": 0,
+  "C_learning_start_s": 0,
+  "C_min_blocks_after_mu": 14,
+  "bootstrapAlphaDeg": 1.0
+}

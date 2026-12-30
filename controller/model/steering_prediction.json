@@ -1,0 +1,6 @@
+{
+  "tau_s": 0.002669350319170954,
+  "compliance_rad_per_N": 1.5724149040755848e-06,
+  "signed_force_offset_rad": -0.000624115828179489,
+  "force_smoothing_N": 100
+}
